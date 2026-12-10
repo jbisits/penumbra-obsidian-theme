@@ -422,13 +422,13 @@ settings:
     --graph-line: var(--text-faint);
     --graph-node: var(--red);
 
-    --blockquote-background-color: var(--background-secondary);
+    --blockquote-background-color: var(--background-modifier-form-field);
     --blockquote-border-color: var(--green);
     --blockquote-font-style: italic;
 
     --bold-color: var(--background-accent);
 
-    --code-background: var(--background-secondary);
+    --code-background: var(--background-modifier-form-field);
 
     --code-normal: var(--text-normal);
     --code-comment: var(--text-faint);
